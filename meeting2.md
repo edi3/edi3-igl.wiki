@@ -6,3 +6,5 @@
 * Walkthrough of initial architecture overview.
 * walkthrough of initial CoO data model
 * Any other business.
+
+## Minutes
