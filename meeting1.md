@@ -8,7 +8,7 @@
 * review the initial principles and requirements at https://edi3.org/specs/edi3-icl/master/
 * discuss resource needs for project contribution
 
-Apologies in advance for anyone joining from USA.  Most participants on this project are from Asia or Europe so those timezones have taken preference.
+Apologies in advance for anyone joining from Americas.  Most participants on this project are from Asia or Europe so those timezones have taken preference.
 
 ## Minutes
 
